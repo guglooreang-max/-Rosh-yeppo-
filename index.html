@@ -6,27 +6,11 @@
 
 <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="theme-color" content="#ffe8f0">
-
-<title>A little surprise for Rosh yeppo 💗</title>
+<title>For Rosh Yeppo 💗</title>
 
 <style>
-
-:root {
-
-  --pink: #f477a5;
-
-  --deep: #b84376;
-
-  --pale: #fff0f6;
-
-  --ink: #75465e;
-
-  --white: #fffafd;
-
-}
 
 * { box-sizing: border-box; }
 
@@ -34,413 +18,125 @@ body {
 
   margin: 0;
 
-  min-height: 100vh;
-
-  color: var(--ink);
-
   font-family: "Trebuchet MS", Arial, sans-serif;
 
-  background:
-
-    radial-gradient(ellipse at 15% 10%, #fff 0%, transparent 38%),
-
-    radial-gradient(ellipse at 90% 90%, #ffc5dc 0%, transparent 42%),
-
-    linear-gradient(145deg, #fff4f8, #ffdfeb, #fff2f7);
+  color: #71334e;
 
   text-align: center;
+
+  background: linear-gradient(145deg, #fff0f6, #ffe0ed, #fff7fb);
 
   overflow-x: hidden;
 
 }
 
-button, a { -webkit-tap-highlight-color: transparent; }
+section {
 
-button { font: inherit; cursor: pointer; }
+  padding: 75px 20px;
 
-button:focus-visible, a:focus-visible {
+  min-height: 85vh;
 
-  outline: 3px solid #b84376;
+  display: flex;
 
-  outline-offset: 4px;
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
 
 }
 
-#sky {
+h1 { font-size: clamp(2.2rem, 8vw, 4rem); }
+
+h2 { font-size: 2rem; }
+
+p { line-height: 1.8; }
+
+button {
+
+  background: #ff75a9;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 30px;
+
+  padding: 14px 25px;
+
+  margin: 8px;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+
+  box-shadow: 0 5px 15px #e99ab955;
+
+  transition: transform .2s;
+
+}
+
+button:hover { transform: translateY(-3px); }
+
+.card {
+
+  background: #ffffffbb;
+
+  padding: 28px;
+
+  border-radius: 25px;
+
+  width: min(90%, 520px);
+
+  box-shadow: 0 10px 35px #b85a8220;
+
+  border: 1px solid #ffffff;
+
+}
+
+.heart {
 
   position: fixed;
 
-  inset: 0;
-
-  overflow: hidden;
+  bottom: -30px;
 
   pointer-events: none;
 
   z-index: 0;
 
-}
-
-.floaty {
-
-  position: absolute;
-
-  bottom: -35px;
-
   animation: floatUp linear forwards;
 
-  opacity: 0;
+  opacity: .75;
 
 }
 
 @keyframes floatUp {
 
-  10% { opacity: .8; }
-
-  100% { transform: translateY(-115vh) rotate(35deg); opacity: 0; }
+  to { transform: translateY(-110vh) rotate(30deg); opacity: 0; }
 
 }
 
-main {
+#letter {
 
-  position: relative;
+  display: none;
 
-  z-index: 1;
-
-  width: min(92%, 510px);
-
-  margin: auto;
-
-  padding: 25px 0 45px;
-
-  min-height: 100vh;
-
-}
-
-.topline {
-
-  font-size: 11px;
-
-  letter-spacing: 3px;
-
-  text-transform: uppercase;
-
-  color: #b65e80;
-
-  margin: 13px 0 20px;
-
-}
-
-h1 {
-
-  font-family: Georgia, serif;
-
-  font-weight: normal;
-
-  font-size: clamp(34px, 9vw, 48px);
-
-  line-height: 1.15;
-
-  color: var(--deep);
-
-  margin: 12px 0;
-
-}
-
-h2 {
-
-  font-family: Georgia, serif;
-
-  font-weight: normal;
-
-  font-size: clamp(25px, 7vw, 33px);
-
-  line-height: 1.3;
-
-  color: var(--deep);
-
-}
-
-p { line-height: 1.8; }
-
-.panel {
-
-  padding: 25px 19px;
-
-  border: 1px solid #fff;
-
-  border-radius: 27px;
-
-  background: rgba(255,255,255,.68);
-
-  box-shadow: 0 14px 45px #a64b7020;
-
-  backdrop-filter: blur(9px);
-
-}
-
-.screen { display: none; animation: appear .45s ease both; }
-
-.screen.active { display: block; }
-
-@keyframes appear {
-
-  from { opacity: 0; transform: translateY(9px); }
-
-  to { opacity: 1; transform: translateY(0); }
-
-}
-
-.emoji-hero {
-
-  font-size: 75px;
-
-  margin: 16px 0;
-
-  filter: drop-shadow(0 8px 12px #dc6e9b30);
-
-}
-
-.small {
-
-  font-size: 13px;
-
-  color: #a76b84;
-
-}
-
-.btn {
-
-  display: inline-block;
-
-  border: 0;
-
-  border-radius: 30px;
-
-  padding: 13px 21px;
-
-  margin: 5px;
-
-  color: white;
-
-  background: linear-gradient(135deg, #ff9cbd, #e95b91);
-
-  box-shadow: 0 7px 18px #db578522;
-
-  text-decoration: none;
-
-  transition: transform .18s;
-
-}
-
-.btn:active { transform: scale(.97); }
-
-.btn.light {
-
-  background: white;
-
-  color: var(--deep);
-
-  border: 1px solid #f4c6d7;
-
-  box-shadow: none;
-
-}
-
-.btn:disabled {
-
-  opacity: .5;
-
-  cursor: not-allowed;
-
-}
-
-.navigation {
-
-  margin-top: 22px;
-
-  display: flex;
-
-  justify-content: space-between;
-
-  align-items: center;
-
-  gap: 8px;
-
-}
-
-.navigation .btn { margin: 0; }
-
-.dots {
-
-  display: flex;
-
-  justify-content: center;
-
-  gap: 6px;
-
-  margin: 18px 0;
-
-}
-
-.dot {
-
-  width: 7px;
-
-  height: 7px;
-
-  background: #edb4c9;
-
-  border-radius: 50%;
-
-}
-
-.dot.on { background: var(--deep); width: 19px; border-radius: 8px; }
-
-.envelope {
-
-  position: relative;
-
-  width: 205px;
-
-  height: 137px;
-
-  max-width: 75%;
-
-  margin: 23px auto;
-
-  border: 0;
-
-  border-radius: 8px;
-
-  background: #f28db1;
-
-  box-shadow: 0 14px 24px #b94c7625;
-
-  overflow: hidden;
-
-}
-
-.envelope:before {
-
-  content: "";
-
-  position: absolute;
-
-  inset: 0;
-
-  background: #ffc0d5;
-
-  clip-path: polygon(0 0, 100% 0, 50% 61%);
-
-}
-
-.envelope:after {
-
-  content: "💌";
-
-  position: absolute;
-
-  left: 50%;
-
-  top: 56%;
-
-  transform: translate(-50%, -50%);
-
-  font-size: 43px;
-
-}
-
-.letter {
-
-  background: #fffdfb;
-
-  border: 1px solid #f5d8e2;
-
-  border-radius: 14px;
-
-  padding: 20px;
+  white-space: pre-line;
 
   text-align: left;
 
-  line-height: 1.9;
+  line-height: 2;
 
-  box-shadow: inset 0 0 20px #f9e9ef50;
+  margin-top: 22px;
 
-}
-
-.letter p { font-size: 15px; }
-
-.signature { text-align: right; color: var(--deep); font-style: italic; }
-
-.gallery {
-
-  display: grid;
-
-  grid-template-columns: 1fr 1fr;
-
-  gap: 12px;
-
-  margin-top: 18px;
+  animation: appear .7s ease;
 
 }
 
-.photo-card {
+@keyframes appear {
 
-  padding: 8px 8px 12px;
+  from { opacity: 0; transform: translateY(12px); }
 
-  background: white;
-
-  border-radius: 9px;
-
-  box-shadow: 0 6px 18px #9e537019;
-
-  transform: rotate(-1deg);
-
-}
-
-.photo-card:nth-child(even) { transform: rotate(1.5deg); }
-
-.photo-card img {
-
-  width: 100%;
-
-  aspect-ratio: 3 / 4;
-
-  object-fit: cover;
-
-  display: block;
-
-  background: #ffe5ef;
-
-  border-radius: 5px;
-
-}
-
-.photo-card p {
-
-  font-family: Georgia, serif;
-
-  font-size: 13px;
-
-  line-height: 1.5;
-
-  margin: 10px 2px 0;
-
-}
-
-.placeholder {
-
-  aspect-ratio: 3 / 4;
-
-  border-radius: 5px;
-
-  background: linear-gradient(145deg, #ffe1ec, #fff5f9);
-
-  display: grid;
-
-  place-items: center;
-
-  font-size: 43px;
+  to { opacity: 1; transform: translateY(0); }
 
 }
 
@@ -448,97 +144,45 @@ p { line-height: 1.8; }
 
   background: white;
 
-  border: 1px solid #fbe0e9;
+  margin: 10px 0;
 
-  padding: 13px;
+  padding: 15px;
 
   border-radius: 16px;
 
-  margin: 10px 0;
-
-  text-align: left;
-
-  line-height: 1.6;
-
 }
-
-.reason span { margin-right: 8px; }
 
 .choice {
 
-  display: inline-flex;
-
-  flex-direction: column;
-
-  align-items: center;
-
-  gap: 8px;
-
-  width: 43%;
-
-  max-width: 155px;
-
-  min-height: 125px;
-
-  justify-content: center;
-
-  border: 1px solid #f3c4d6;
-
-  border-radius: 20px;
-
-  background: white;
-
-  color: var(--deep);
-
-  padding: 12px 8px;
-
-}
-
-.sticker { font-size: 43px; }
-
-#answerMessage {
-
-  min-height: 50px;
-
-  line-height: 1.7;
-
-  color: var(--deep);
-
-  margin-top: 16px;
-
-}
-
-.pref {
-
-  display: block;
-
-  text-align: left;
-
-  margin: 10px 0;
-
-  border: 1px solid #f3c6d8;
+  display: inline-block;
 
   background: #fff;
 
-  border-radius: 15px;
+  border: 1px solid #ffc2d9;
 
-  padding: 13px;
+  border-radius: 18px;
 
-  line-height: 1.5;
+  padding: 14px 18px;
+
+  margin: 7px;
 
   cursor: pointer;
 
 }
 
-.pref input { accent-color: #e85c93; margin-right: 9px; }
+.choice input { accent-color: #ff75a9; }
 
-footer { padding: 23px 0 0; font-size: 12px; color: #ac7188; }
+#answer, #dateAnswer {
 
-@media (prefers-reduced-motion: reduce) {
+  min-height: 35px;
 
-  *, *::before, *::after { animation: none !important; transition: none !important; }
+  margin-top: 15px;
+
+  font-weight: bold;
 
 }
+
+footer { padding: 30px 15px; }
 
 </style>
 
@@ -546,511 +190,269 @@ footer { padding: 23px 0 0; font-size: 12px; color: #ac7188; }
 
 <body>
 
-<div id="sky" aria-hidden="true"></div>
+<!-- Background music: upload your permitted audio file as music.mp3 -->
 
-<main>
+<audio id="bgMusic" autoplay loop>
 
-  <div class="topline">a tiny website, made with courage ♡</div>
+  <source src="music.mp3" type="audio/mpeg">
 
-  <div class="dots" id="dots" aria-label="Page progress"></div>
+</audio>
 
-  <!-- PAGE 1: WELCOME -->
+<section>
 
-  <section class="screen active" data-page="0">
+  <div style="font-size:3rem">💗 🧸 🌷</div>
 
-    <div class="panel">
+  <p>A little website made with a lot of love</p>
 
-      <p class="small">psst... this is for you</p>
+  <h1>For you, Rosh Yeppo 💕</h1>
 
-      <div class="emoji-hero">🎀💗</div>
+  <p>Someone special deserves a little something special.</p>
 
-      <h1>Hi, Rosh yeppo!</h1>
+  <button onclick="startMusic(); document.getElementById('letterSection').scrollIntoView({behavior:'smooth'})">
 
-      <p>
+    Open your little surprise 💌
 
-        I made you a little something.<br>
+  </button>
 
-        It's nothing too serious... just a tiny surprise. 🌷
+  <p style="font-size:.85rem">Made just for you ✨</p>
 
-      </p>
+</section>
 
-      <p class="small">Ready to see what's inside?</p>
+<section id="letterSection">
 
-      <button class="btn" onclick="go(1)">Open your surprise ✨</button>
+  <h2>A little letter for you 💌</h2>
 
-    </div>
+  <div class="card">
 
-  </section>
+    <div style="font-size:4rem">✉️</div>
 
-  <!-- PAGE 2: ENVELOPE -->
+    <p>There's something inside for you...</p>
 
-  <section class="screen" data-page="1">
+    <button onclick="openLetter()">Open my letter 💗</button>
 
-    <div class="panel">
+    <div id="letter">Dear Rosh Yeppo 💗,
 
-      <p class="small">ONE LITTLE ENVELOPE</p>
+I don't always know how to put my feelings into words, so I wanted to make this little corner of the internet for you.
 
-      <h2>A letter for you 💌</h2>
+You have your own special way of making ordinary moments feel a little more beautiful.
 
-      <p>Okay, I might be a little shy about this...</p>
+I don't need everything to be perfect. I just wanted to do something thoughtful that might make you smile.
 
-      <button class="envelope" onclick="openLetter()" aria-label="Open the letter"></button>
+Whatever your answer is, I hope this little surprise makes your day sweeter.
 
-      <p id="envelopeHint" class="small">Tap the envelope to open it.</p>
+Take care of yourself, okay? 🌷
 
-      <div id="letter" class="letter" hidden>
+With lots of warmth,
 
-        <p>Dear Rosh yeppo, 💗</p>
-
-        <p>
-
-          Sooo... I have a tiny confession. I think you're really
-
-          special, and I sometimes catch myself smiling when I think
-
-          about you. And yes, making this website took a little courage. 🥹
-
-        </p>
-
-        <p>
-
-          I don't know if you feel the same way, and that's okay.
-
-          I just wanted to do something cute to let you know that
-
-          someone out here thinks you're pretty wonderful.
-
-        </p>
-
-        <p>
-
-          No pressure, no expectations. Just me being a little honest
-
-          and hoping this makes you smile. 🌸
-
-        </p>
-
-        <p class="signature">From someone with a little crush 💗</p>
-
-      </div>
-
-      <button class="btn" onclick="go(2)">Next page →</button>
-
-    </div>
-
-  </section>
-
-  <!-- PAGE 3: PHOTO GALLERY -->
-
-  <section class="screen" data-page="2">
-
-    <div class="panel">
-
-      <p class="small">A LITTLE SCRAPBOOK</p>
-
-      <h2>Little moments, lovely you 🌷</h2>
-
-      <p>
-
-        Here are some little photo spaces for the pictures
-
-        you choose to share.
-
-      </p>
-
-      <div class="gallery">
-
-        <!-- Replace each placeholder with your own photo file.
-
-             Example: <img src="rosh1.jpg" alt="Photo 1"> -->
-
-        <div class="photo-card">
-
-          <div class="placeholder">🌸</div>
-
-          <p>Your caption for photo one goes here 💗</p>
-
-        </div>
-
-        <div class="photo-card">
-
-          <div class="placeholder">🦋</div>
-
-          <p>Your caption for photo two goes here ✨</p>
-
-        </div>
-
-        <div class="photo-card">
-
-          <div class="placeholder">🎀</div>
-
-          <p>Your caption for photo three goes here 🌷</p>
-
-        </div>
-
-        <div class="photo-card">
-
-          <div class="placeholder">💐</div>
-
-          <p>Your caption for photo four goes here 💌</p>
-
-        </div>
-
-      </div>
-
-      <p class="small">You can add your own pictures and descriptions later.</p>
-
-      <button class="btn" onclick="go(3)">One more thing →</button>
-
-    </div>
-
-  </section>
-
-  <!-- PAGE 4: REASONS -->
-
-  <section class="screen" data-page="3">
-
-    <div class="panel">
-
-      <p class="small">NOT A BIG SPEECH, PROMISE</p>
-
-      <h2>A few things I appreciate 💗</h2>
-
-      <div class="reason"><span>🌷</span> You have a way of making an ordinary day feel special.</div>
-
-      <div class="reason"><span>🦋</span> You give me butterflies without even trying.</div>
-
-      <div class="reason"><span>✨</span> There's something about you that makes me curious to know you better.</div>
-
-      <div class="reason"><span>😊</span> Honestly, I just wanted you to have a reason to smile today.</div>
-
-      <p class="small">
-
-        These are little feelings, not expectations.
-
-        You don't owe me anything in return. 🤍
-
-      </p>
-
-      <button class="btn" onclick="go(4)">Okay... the question 💗</button>
-
-    </div>
-
-  </section>
-
-  <!-- PAGE 5: CONFESSION -->
-
-  <section class="screen" data-page="4">
-
-    <div class="panel">
-
-      <p class="small">TAKING A LITTLE COURAGE...</p>
-
-      <div class="emoji-hero">🥹💗</div>
-
-      <h2>Will you be my girlfriend?</h2>
-
-      <p>
-
-        I like you, and I'd love to get to know you more.
-
-        But only if that's something you want too. 🌸
-
-      </p>
-
-      <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin:20px 0;">
-
-        <button class="choice" onclick="answer('yes')">
-
-          <span class="sticker">🥰</span>
-
-          <strong>Yes! 💗</strong>
-
-          <span class="small">happy smile</span>
-
-        </button>
-
-        <button class="choice" onclick="answer('no')">
-
-          <span class="sticker">🥹💧</span>
-
-          <strong>No, sorry 🤍</strong>
-
-          <span class="small">tiny teary face</span>
-
-        </button>
-
-      </div>
-
-      <p id="answerMessage" aria-live="polite">
-
-        Whatever your answer, thank you for reading my little surprise.
-
-      </p>
-
-      <div id="dateNext" hidden>
-
-        <p>EEEE, thank you for giving me a chance! 🥹💗</p>
-
-        <button class="btn" onclick="go(5)">Choose a date idea 🌷</button>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- PAGE 6: DATE PREFERENCE -->
-
-  <section class="screen" data-page="5">
-
-    <div class="panel">
-
-      <p class="small">ONLY IF YOU'D LIKE TO 💗</p>
-
-      <div class="emoji-hero">🌷🧺</div>
-
-      <h2>What kind of first date sounds nice?</h2>
-
-      <p>Pick whatever sounds comfortable to you.</p>
-
-      <label class="pref"><input type="radio" name="date" value="A cute café">☕ A cute café and a little chat</label>
-
-      <label class="pref"><input type="radio" name="date" value="A walk somewhere nice">🌳 A walk somewhere nice</label>
-
-      <label class="pref"><input type="radio" name="date" value="A picnic">🧺 A little picnic</label>
-
-      <label class="pref"><input type="radio" name="date" value="Something else">🎀 Something else / let's decide together</label>
-
-      <button class="btn" onclick="saveDate()">That's my choice 💗</button>
-
-      <p id="dateMessage" aria-live="polite"></p>
-
-      <p class="small">It's just an idea, not a plan until we both agree.</p>
-
-    </div>
-
-  </section>
-
-  <!-- PAGE 7: MUSIC -->
-
-  <section class="screen" data-page="6">
-
-    <div class="panel">
-
-      <p class="small">A LITTLE SONG FOR THE VIBE</p>
-
-      <div class="emoji-hero">🎧🌸</div>
-
-      <h2>One last little thing</h2>
-
-      <p>
-
-        I picked a song that fits this soft, dreamy feeling.
-
-        If you'd like to listen, tap below. 💗
-
-      </p>
-
-      <a class="btn" href="https://www.youtube.com/results?search_query=beabadoobee+Glue+Song+official"
-
-         target="_blank" rel="noopener noreferrer">
-
-        Listen to Glue Song ♫
-
-      </a>
-
-      <p class="small">Opens YouTube so you can choose the official recording.</p>
-
-      <div style="font-size:44px; margin:15px;">💗🦋💗</div>
-
-      <h2>Thank you for being you.</h2>
-
-      <p>
-
-        Whatever happens, I hope this little page made you smile.
-
-        Take care, Rosh yeppo. 🌷
-
-      </p>
-
-      <p class="signature">Made with a little courage ♡</p>
-
-      <button class="btn light" onclick="go(0)">See it again ↺</button>
-
-    </div>
-
-  </section>
-
-  <div class="navigation">
-
-    <button class="btn light" id="backBtn" onclick="go(page-1)">← Back</button>
-
-    <span class="small" id="pageLabel">Page 1 of 7</span>
-
-    <button class="btn light" id="nextBtn" onclick="go(page+1)">Next →</button>
+Someone who thinks you're special 💗</div>
 
   </div>
 
-  <footer>made with a little courage & lots of pink ♡</footer>
+</section>
 
-</main>
+<section>
+
+  <h2>Little things I appreciate about you 🫶</h2>
+
+  <div class="card">
+
+    <div class="reason">🌷 Your own unique personality</div>
+
+    <div class="reason">✨ The little things that make you, YOU</div>
+
+    <div class="reason">😊 The way you can make a moment feel special</div>
+
+    <div class="reason">💗 The happiness of getting to know you</div>
+
+    <div class="reason">🧸 Simply being yourself</div>
+
+  </div>
+
+  <p>Never forget that you deserve kindness and happiness. 💕</p>
+
+</section>
+
+<section>
+
+  <h2>Can I ask you something? 💗</h2>
+
+  <div class="card">
+
+    <div style="font-size:3rem">🥹💖</div>
+
+    <p style="font-size:1.25rem">
+
+      Would you like to give us a chance to get to know each other better?
+
+    </p>
+
+    <button onclick="chooseAnswer('yes')">Yes 💗</button>
+
+    <button onclick="chooseAnswer('no')">No 💐</button>
+
+    <div id="answer" aria-live="polite"></div>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>A tiny dream date 🌸</h2>
+
+  <div class="card">
+
+    <p>If you'd ever like to, which sounds nicest to you?</p>
+
+    <label class="choice">
+
+      <input type="radio" name="date" value="A peaceful walk 🌷">
+
+      A peaceful walk 🌷
+
+    </label>
+
+    <label class="choice">
+
+      <input type="radio" name="date" value="Snacks and lots of chatting 🍰">
+
+      Snacks and lots of chatting 🍰
+
+    </label>
+
+    <label class="choice">
+
+      <input type="radio" name="date" value="A cute little café ☕">
+
+      A cute little café ☕
+
+    </label>
+
+    <label class="choice">
+
+      <input type="radio" name="date" value="Whatever feels comfortable 😊">
+
+      Whatever feels comfortable 😊
+
+    </label>
+
+    <br>
+
+    <button onclick="showDate()">My choice 💕</button>
+
+    <div id="dateAnswer" aria-live="polite"></div>
+
+    <p style="font-size:.9rem">Only if you'd like to, of course. 💗</p>
+
+  </div>
+
+</section>
+
+<footer>
+
+  Made with care, little hearts and a big smile 💗
+
+  <p>For Rosh Yeppo 🌷</p>
+
+</footer>
 
 <script>
 
-let page = 0;
+const music = document.getElementById("bgMusic");
 
-const screens = [...document.querySelectorAll(".screen")];
+music.volume = 0.35;
 
-const dots = document.getElementById("dots");
+// Try autoplay. If blocked, start after her first interaction.
 
-screens.forEach((_, i) => {
+function startMusic() {
 
-  const dot = document.createElement("span");
+  music.play().catch(() => {});
 
-  dot.className = "dot" + (i === 0 ? " on" : "");
+}
 
-  dots.appendChild(dot);
+window.addEventListener("load", startMusic);
+
+["pointerdown", "keydown"].forEach(eventName => {
+
+  document.addEventListener(eventName, startMusic, { once: true });
 
 });
 
-function go(n) {
-
-  if (n < 0 || n >= screens.length) return;
-
-  page = n;
-
-  screens.forEach((screen, i) => {
-
-    screen.classList.toggle("active", i === page);
-
-  });
-
-  [...dots.children].forEach((dot, i) => {
-
-    dot.classList.toggle("on", i === page);
-
-  });
-
-  document.getElementById("pageLabel").textContent =
-
-    "Page " + (page + 1) + " of " + screens.length;
-
-  document.getElementById("backBtn").disabled = page === 0;
-
-  document.getElementById("nextBtn").hidden =
-
-    page === screens.length - 1 || page === 4 || page === 5;
-
-  window.scrollTo({ top: 0, behavior: "smooth" });
-
-}
-
 function openLetter() {
 
-  const letter = document.getElementById("letter");
+  document.getElementById("letter").style.display = "block";
 
-  letter.hidden = false;
-
-  document.getElementById("envelopeHint").textContent =
-
-    "A little honesty, just for you. 💗";
-
-  burst(12);
+  startMusic();
 
 }
 
-function answer(choice) {
+function chooseAnswer(answer) {
 
-  const msg = document.getElementById("answerMessage");
+  const output = document.getElementById("answer");
 
-  const next = document.getElementById("dateNext");
+  if (answer === "yes") {
 
-  if (choice === "yes") {
+    output.textContent =
 
-    msg.textContent =
-
-      "AWWW, that made me smile! 🥹💗 Thank you for giving this a chance.";
-
-    next.hidden = false;
-
-    burst(20);
+      "Aww, thank you for being open to it 💗 Let's take things one step at a time!";
 
   } else {
 
-    msg.textContent =
+    output.textContent =
 
-      "That's completely okay. 🤍 Thank you for being honest with me. " +
-
-      "I respect your answer, and I hope we can still be kind to each other.";
-
-    next.hidden = true;
-
-    burst(4);
+      "That's completely okay 💐 Thank you for being honest. I respect your choice.";
 
   }
 
+  startMusic();
+
 }
 
-function saveDate() {
+function showDate() {
 
-  const picked = document.querySelector('input[name="date"]:checked');
+  const selected = document.querySelector('input[name="date"]:checked');
 
-  const message = document.getElementById("dateMessage");
+  const output = document.getElementById("dateAnswer");
 
-  if (!picked) {
+  if (!selected) {
 
-    message.textContent = "Choose whichever sounds nice to you, or skip it. 🌷";
+    output.textContent = "Choose whichever feels nicest to you 🌷";
 
     return;
 
   }
 
-  message.textContent =
+  output.textContent = "Your choice: " + selected.value + " 💗";
 
-    "Cute choice! 💗 You picked: " + picked.value +
-
-    ". We can talk about it together if we both want to.";
+  startMusic();
 
 }
 
-function burst(count) {
+// Floating hearts
 
-  for (let i = 0; i < count; i++) {
+const hearts = ["💗", "💕", "♡", "🌸", "💖"];
 
-    setTimeout(makeHeart, i * 70);
+function createHeart() {
 
-  }
+  const heart = document.createElement("div");
 
-}
+  heart.className = "heart";
 
-function makeHeart() {
+  heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
 
-  const heart = document.createElement("span");
+  heart.style.left = Math.random() * 100 + "vw";
 
-  heart.className = "floaty";
+  heart.style.fontSize = (14 + Math.random() * 18) + "px";
 
-  heart.textContent = ["♡", "♥", "💗", "✧", "💕"][
+  heart.style.animationDuration = (6 + Math.random() * 5) + "s";
 
-    Math.floor(Math.random() * 5)
+  document.body.appendChild(heart);
 
-  ];
-
-  heart.style.left = Math.random() * 100 + "%";
-
-  heart.style.fontSize = (12 + Math.random() * 20) + "px";
-
-  heart.style.animationDuration = (6 + Math.random() * 7) + "s";
-
-  document.getElementById("sky").appendChild(heart);
-
-  heart.addEventListener("animationend", () => heart.remove());
+  setTimeout(() => heart.remove(), 11000);
 
 }
 
-setInterval(makeHeart, 700);
-
-go(0);
+setInterval(createHeart, 650);
 
 </script>
 
