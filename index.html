@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#ffe4ee">
+
+<title>For Rosh yeppo 💗</title>
+
+<style>
+
+:root {
+
+  --pink: #ff6f9f;
+
+  --deep: #c83770;
+
+  --cream: #fff8fb;
+
+  --ink: #75465b;
+
+}
+
+* { box-sizing: border-box; }
+
+body {
+
+  margin: 0;
+
+  min-height: 100vh;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  color: var(--ink);
+
+  background:
+
+    radial-gradient(ellipse at 15% 15%, #fff 0%, transparent 35%),
+
+    radial-gradient(ellipse at 85% 80%, #ffc5da 0%, transparent 42%),
+
+    linear-gradient(145deg, #ffeaf2, #ffd8e7, #fff5f8);
+
+  overflow-x: hidden;
+
+  text-align: center;
+
+}
+
+button { font: inherit; cursor: pointer; }
+
+#hearts {
+
+  position: fixed;
+
+  inset: 0;
+
+  overflow: hidden;
+
+  pointer-events: none;
+
+  z-index: 0;
+
+}
+
+.heart {
+
+  position: absolute;
+
+  bottom: -40px;
+
+  opacity: 0;
+
+  animation: floatUp linear forwards;
+
+}
+
+@keyframes floatUp {
+
+  10% { opacity: .75; }
+
+  100% { transform: translateY(-115vh) rotate(35deg); opacity: 0; }
+
+}
+
+main {
+
+  position: relative;
+
+  z-index: 1;
+
+  width: min(92%, 520px);
+
+  margin: auto;
+
+  padding: 42px 0 55px;
+
+}
+
+.eyebrow {
+
+  text-transform: uppercase;
+
+  letter-spacing: 3px;
+
+  font-size: 11px;
+
+  color: #b45d7c;
+
+}
+
+h1 {
+
+  font-size: clamp(34px, 9vw, 49px);
+
+  line-height: 1.12;
+
+  margin: 14px 0;
+
+  color: var(--deep);
+
+  font-weight: normal;
+
+}
+
+.subtitle {
+
+  line-height: 1.8;
+
+  font-size: 16px;
+
+  max-width: 370px;
+
+  margin: 0 auto 28px;
+
+}
+
+.glass {
+
+  padding: 25px 19px;
+
+  border: 1px solid rgba(255,255,255,.9);
+
+  border-radius: 25px;
+
+  background: rgba(255,255,255,.57);
+
+  box-shadow: 0 15px 50px #bd64851c;
+
+  backdrop-filter: blur(10px);
+
+}
+
+.envelope-wrap {
+
+  padding: 20px 0 12px;
+
+}
+
+.envelope {
+
+  position: relative;
+
+  width: 210px;
+
+  height: 140px;
+
+  max-width: 75vw;
+
+  margin: 12px auto 20px;
+
+  border: 0;
+
+  background: #f48aae;
+
+  border-radius: 9px;
+
+  box-shadow: 0 13px 25px #a74c6a2b;
+
+  overflow: hidden;
+
+  transition: transform .3s;
+
+}
+
+.envelope:hover { transform: translateY(-3px); }
+
+.envelope:before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: #ffb5ce;
+
+  clip-path: polygon(0 0, 100% 0, 50% 60%);
+
+  z-index: 2;
+
+}
+
+.envelope:after {
+
+  content: "💗";
+
+  position: absolute;
+
+  z-index: 3;
+
+  left: 50%;
+
+  top: 54%;
+
+  transform: translate(-50%, -50%);
+
+  font-size: 36px;
+
+  filter: drop-shadow(0 2px 2px #9f466644);
+
+}
+
+.envelope span {
+
+  position: absolute;
+
+  bottom: 9px;
+
+  left: 0;
+
+  right: 0;
+
+  font-size: 12px;
+
+  letter-spacing: 2px;
+
+  color: #8f3155;
+
+  z-index: 1;
+
+}
+
+.btn {
+
+  border: none;
+
+  border-radius: 999px;
+
+  padding: 13px 21px;
+
+  background: linear-gradient(135deg, #ff8db2, #ec5488);
+
+  color: white;
+
+  box-shadow: 0 7px 18px #d94c802c;
+
+  transition: transform .2s, opacity .2s;
+
+}
+
+.btn:hover { transform: translateY(-2px); }
+
+.btn:active { transform: scale(.97); }
+
+.btn.secondary {
+
+  color: #a04469;
+
+  background: #fff;
+
+  border: 1px solid #f6c2d5;
+
+  box-shadow: none;
+
+}
+
+#letterSection {
+
+  display: none;
+
+  margin-top: 22px;
+
+  animation: appear .8s ease both;
+
+}
+
+#letterSection.show { display: block; }
+
+.letter {
+
+  padding: 25px 22px;
+
+  background: #fffdf9;
+
+  border: 1px solid #f8d8e2;
+
+  border-radius: 5px;
+
+  box-shadow: 0 10px 30px #9e4d6818;
+
+  text-align: left;
+
+  line-height: 1.95;
+
+  font-size: 16px;
+
+}
+
+.letter h2 {
+
+  text-align: center;
+
+  color: var(--deep);
+
+  font-weight: normal;
+
+  font-size: 28px;
+
+}
+
+.letter .signoff {
+
+  text-align: right;
+
+  color: var(--deep);
+
+  font-style: italic;
+
+}
+
+#question {
+
+  display: none;
+
+  margin-top: 22px;
+
+  animation: appear .8s ease both;
+
+}
+
+#question.show { display: block; }
+
+#question h2 {
+
+  font-weight: normal;
+
+  font-size: 27px;
+
+  color: var(--deep);
+
+}
+
+.answers {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+
+  margin: 20px 0 10px;
+
+}
+
+#reply {
+
+  min-height: 52px;
+
+  line-height: 1.7;
+
+  padding: 8px;
+
+  color: #a83b68;
+
+}
+
+.music {
+
+  position: fixed;
+
+  z-index: 5;
+
+  top: 14px;
+
+  right: 14px;
+
+  padding: 10px 14px;
+
+  border: 1px solid #fff;
+
+  background: #ffffffc9;
+
+  color: #a83b68;
+
+  border-radius: 30px;
+
+  box-shadow: 0 5px 20px #8f3e5b12;
+
+}
+
+footer {
+
+  margin-top: 28px;
+
+  font-size: 12px;
+
+  color: #a86a82;
+
+  letter-spacing: .5px;
+
+}
+
+.sparkle { color: #ec6594; }
+
+@keyframes appear {
+
+  from { opacity: 0; transform: translateY(12px); }
+
+  to { opacity: 1; transform: translateY(0); }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *, *::before, *::after {
+
+    animation-duration: .01ms !important;
+
+    transition-duration: .01ms !important;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="hearts" aria-hidden="true"></div>
+
+<button class="music" id="musicBtn" type="button"
+
+        aria-pressed="false">♫ Music: Off</button>
+
+<main>
+
+  <p class="eyebrow">A little something from my heart</p>
+
+  <h1>For 💗Rosh yeppo💗</h1>
+
+  <p class="subtitle">
+
+    Some things are easier to write than to say...
+
+    so I made this little corner of the internet just for you. 🌷
+
+  </p>
+
+  <section class="glass" id="intro">
+
+    <div class="envelope-wrap">
+
+      <div style="font-size:13px; margin-bottom:8px;">
+
+        ✨ A little surprise is waiting ✨
+
+      </div>
+
+      <button class="envelope" id="openBtn"
+
+              type="button" aria-label="Open your letter">
+
+        <span>OPEN WITH LOVE</span>
+
+      </button>
+
+      <p style="font-size:14px; line-height:1.7;">
+
+        Tap the envelope, Rosh yeppo. 💌
+
+      </p>
+
+    </div>
+
+    <button class="btn" id="revealBtn" type="button">
+
+      Open your little surprise 💗
+
+    </button>
+
+  </section>
+
+  <section id="letterSection">
+
+    <div class="letter">
+
+      <h2>Dear Rosh yeppo, 💗</h2>
+
+      <p>
+
+        I don't know if these words can explain everything,
+
+        but I wanted to make something a little different
+
+        just for you.
+
+      </p>
+
+      <p>
+
+        There's something beautiful about the way one person
+
+        can make an ordinary day feel a little more special.
+
+        Sometimes, even a small moment can stay in your mind
+
+        longer than you expect.
+
+      </p>
+
+      <p>
+
+        And honestly, you have become one of those people
+
+        for me. Your presence brings a little extra happiness
+
+        to my thoughts, and that is something I wanted you to know.
+
+      </p>
+
+      <p>
+
+        I don't want you to feel any pressure reading this.
+
+        I just wanted to be honest about my feelings and
+
+        give you a reason to smile today. 🌸
+
+      </p>
+
+      <p>
+
+        Whatever your answer may be, I respect you.
+
+        I'm simply glad I got to make this little surprise
+
+        for you.
+
+      </p>
+
+      <p class="signoff">
+
+        With a little courage and lots of warmth,<br>
+
+        Someone who thinks you're special 💗
+
+      </p>
+
+    </div>
+
+    <section class="glass" id="question">
+
+      <p class="eyebrow">One little question</p>
+
+      <h2>Can I make you smile a little more? 🌷</h2>
+
+      <p style="line-height:1.8; font-size:14px;">
+
+        No pressure, okay? Your honest answer matters to me.
+
+      </p>
+
+      <div class="answers">
+
+        <button class="btn" id="yesBtn" type="button">
+
+          Aww, yes 💗
+
+        </button>
+
+        <button class="btn secondary" id="thinkBtn" type="button">
+
+          Let me think 🤍
+
+        </button>
+
+      </div>
+
+      <p id="reply" aria-live="polite"></p>
+
+    </section>
+
+  </section>
+
+  <footer>
+
+    Made with a little courage <span class="sparkle">♡</span>
+
+    and lots of pink.
+
+  </footer>
+
+</main>
+
+<script>
+
+const heartsBox = document.getElementById("hearts");
+
+const letterSection = document.getElementById("letterSection");
+
+const question = document.getElementById("question");
+
+const revealBtn = document.getElementById("revealBtn");
+
+const openBtn = document.getElementById("openBtn");
+
+const musicBtn = document.getElementById("musicBtn");
+
+let opened = false;
+
+let audioCtx = null;
+
+let musicTimer = null;
+
+let musicOn = false;
+
+let noteIndex = 0;
+
+// Gentle floating hearts
+
+function makeHeart() {
+
+  const heart = document.createElement("span");
+
+  heart.className = "heart";
+
+  heart.textContent = ["♡", "♥", "💗", "✧", "💕"][
+
+    Math.floor(Math.random() * 5)
+
+  ];
+
+  heart.style.left = Math.random() * 100 + "%";
+
+  heart.style.fontSize = (12 + Math.random() * 19) + "px";
+
+  heart.style.animationDuration = (7 + Math.random() * 7) + "s";
+
+  heartsBox.appendChild(heart);
+
+  heart.addEventListener("animationend", () => heart.remove());
+
+}
+
+setInterval(makeHeart, 650);
+
+// Open the surprise
+
+function openLetter() {
+
+  if (opened) {
+
+    letterSection.scrollIntoView({ behavior: "smooth", block: "start" });
+
+    return;
+
+  }
+
+  opened = true;
+
+  letterSection.classList.add("show");
+
+  question.classList.add("show");
+
+  revealBtn.textContent = "Your letter is open 💗";
+
+  openBtn.setAttribute("aria-label", "Your letter is open");
+
+  burstHearts(18);
+
+  setTimeout(() => {
+
+    letterSection.scrollIntoView({ behavior: "smooth", block: "start" });
+
+  }, 180);
+
+}
+
+openBtn.addEventListener("click", openLetter);
+
+revealBtn.addEventListener("click", openLetter);
+
+function burstHearts(amount) {
+
+  for (let i = 0; i < amount; i++) {
+
+    setTimeout(makeHeart, i * 90);
+
+  }
+
+}
+
+// Respectful responses
+
+document.getElementById("yesBtn").addEventListener("click", () => {
+
+  document.getElementById("reply").textContent =
+
+    "Awww, that made me smile! 💗 Thank you for being you. 🌷";
+
+  burstHearts(12);
+
+});
+
+document.getElementById("thinkBtn").addEventListener("click", () => {
+
+  document.getElementById("reply").textContent =
+
+    "Of course 🤍 Take all the time you need. No pressure at all. 🌸";
+
+});
+
+// Soft, original synthesized melody. No music file or paid API needed.
+
+const melody = [
+
+  523.25, 659.25, 783.99, 659.25,
+
+  587.33, 659.25, 523.25, 392.00,
+
+  440.00, 523.25, 659.25, 523.25,
+
+  493.88, 440.00, 392.00, 440.00
+
+];
+
+function playNote(freq, start, duration) {
+
+  const osc = audioCtx.createOscillator();
+
+  const gain = audioCtx.createGain();
+
+  osc.type = "sine";
+
+  osc.frequency.setValueAtTime(freq, start);
+
+  gain.gain.setValueAtTime(0.0001, start);
+
+  gain.gain.exponentialRampToValueAtTime(0.055, start + 0.04);
+
+  gain.gain.setValueAtTime(0.035, start + duration * 0.65);
+
+  gain.gain.exponentialRampToValueAtTime(
+
+    0.0001, start + duration
+
+  );
+
+  osc.connect(gain);
+
+  gain.connect(audioCtx.destination);
+
+  osc.start(start);
+
+  osc.stop(start + duration + 0.02);
+
+}
+
+function scheduleMusic() {
+
+  if (!musicOn || !audioCtx) return;
+
+  const now = audioCtx.currentTime;
+
+  for (let i = 0; i < melody.length; i++) {
+
+    const offset = i * 0.34;
+
+    playNote(melody[(noteIndex + i) % melody.length],
+
+             now + offset, 0.48);
+
+  }
+
+  noteIndex = (noteIndex + melody.length) % melody.length;
+
+  musicTimer = setTimeout(scheduleMusic, melody.length * 340);
+
+}
+
+async function toggleMusic() {
+
+  if (musicOn) {
+
+    musicOn = false;
+
+    clearTimeout(musicTimer);
+
+    if (audioCtx && audioCtx.state !== "closed") {
+
+      await audioCtx.suspend();
+
+    }
+
+    musicBtn.textContent = "♫ Music: Off";
+
+    musicBtn.setAttribute("aria-pressed", "false");
+
+    return;
+
+  }
+
+  try {
+
+    if (!audioCtx || audioCtx.state === "closed") {
+
+      audioCtx = new (window.AudioContext ||
+
+                      window.webkitAudioContext)();
+
+    }
+
+    await audioCtx.resume();
+
+    musicOn = true;
+
+    musicBtn.textContent = "♫ Music: On";
+
+    musicBtn.setAttribute("aria-pressed", "true");
+
+    scheduleMusic();
+
+  } catch (error) {
+
+    musicBtn.textContent = "Music unavailable";
+
+  }
+
+}
+
+musicBtn.addEventListener("click", toggleMusic);
+
+</script>
+
+</body>
+
+</html>
